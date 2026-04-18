@@ -1,0 +1,15 @@
+{
+  "itemGroup.devil_anvil": "Example Mod Tab",
+  "block.devil_anvil.example_block": "Example Block",
+  "item.devil_anvil.example_item": "Example Item",
+
+  "devil_anvil.configuration.title": "Devil Anvil Configs",
+  "devil_anvil.configuration.section.devil_anvil.common.toml": "Devil Anvil Configs",
+  "devil_anvil.configuration.section.devil_anvil.common.toml.title": "Devil Anvil Configs",
+  "devil_anvil.configuration.items": "Item List",
+  "devil_anvil.configuration.logDirtBlock": "Log Dirt Block",
+  "devil_anvil.configuration.magicNumberIntroduction": "Magic Number Text",
+  "devil_anvil.configuration.magicNumber": "Magic Number",
+
+  "item.devil_anvil.bedrock_pickaxe": "Bedrock Break Pickaxe"
+}
